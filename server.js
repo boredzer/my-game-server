@@ -63,6 +63,6 @@ class MyRoom extends Room {
 // 🚀 หัวใจสำคัญ: แยกห้องตาม discordChannelId
 gameServer.define("game", MyRoom).filterBy(['discordChannelId']);
 
-gameServer.listen(2567).then(() => {
+gameServer.listen(process.env.PORT || 2567).then(() => {
     console.log("🚀 Server is ready on port 2567");
 });
